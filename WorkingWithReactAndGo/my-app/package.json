@@ -43,7 +43,7 @@
     "postcss": "^8.5.18",
     "postcss-selector-parser": "^7.1.6",
     "webpack-dev-server": "^5.2.6",
-    "http-proxy-middleware": "^2.0.10",
+    "http-proxy-middleware": "^2.0.12",
     "tmp": "0.2.7",
     "node-forge": ">=1.4.0",
     "js-yaml": "^4.3.2",
