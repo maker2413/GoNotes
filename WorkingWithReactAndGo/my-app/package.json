@@ -60,7 +60,8 @@
     "@babel/core": "7.29.6",
     "jsdom": {
       "ws": "7.5.11"
-    }
+    },
+    "websocket-driver": "^0.8.3"
   },
   "devDependencies": {
     "patch-package": "^8.0.0"
